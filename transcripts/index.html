@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Academic Transcripts | Helena Carvalho Leal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Lora:wght@400;600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <script src="../script.js" defer></script>
+  </head>
+  <body class="transcript-page">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="logo" href="../index.html">HL</a>
+        <div class="nav-links">
+          <a href="../index.html">Home</a
+          ><a href="../cv.html">Curriculum Vitae</a
+          ><a href="../documents/resume_HelenaCarvalhoLeal.pdf" target="_blank" rel="noopener noreferrer">Resume</a
+          ><a href="index.html">Transcripts</a>
+        </div>
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch color theme"
+        >
+          <span aria-hidden="true">☀</span>
+        </button>
+      </nav>
+    </header>
+    <main class="transcript-main">
+      <a class="back" href="../index.html">← Back to homepage</a>
+      <header>
+        <div class="eyebrow">Academic Records</div>
+        <h1>Academic Transcripts</h1>
+        <p class="subtitle">Helena Carvalho Leal</p>
+      </header>
+      <style>
+        .program-grid {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 20px;
+          margin: 30px 0;
+        }
+        .program-card {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          padding: 26px;
+          border: 1px solid var(--line);
+          border-radius: 12px;
+          background: var(--paper);
+          text-decoration: none;
+          transition:
+            transform 0.2s,
+            border-color 0.2s;
+          color: var(--ink) !important;
+        }
+        .program-card:hover {
+          border-color: var(--accent);
+          transform: translateY(-3px);
+        }
+        .program-card h2 {
+          margin: 0;
+          color: var(--heading);
+          font-size: 24px;
+        }
+        .program-card p {
+          margin: 0;
+          color: var(--muted);
+        }
+        .program-card .program-link {
+          color: var(--accent);
+          font-weight: 600;
+          margin-top: auto;
+          padding-top: 12px;
+        }
+        @media (max-width: 700px) {
+          .program-grid {
+            grid-template-columns: 1fr;
+          }
+        }
+      </style>
+      <p class="note">
+        Select a program to view its academic coursework. These are unofficial
+        web summaries, not complete official transcripts.
+      </p>
+      <div class="program-grid">
+        <a class="program-card" href="transcript-biomedicine.html"
+          ><div class="eyebrow">01</div>
+          <h2>Bachelor’s in Biomedicine</h2>
+          <p>Tiradentes University (UNIT)</p>
+          <p>2019 · Studies not completed</p>
+          <p>8.45 / 10.00</p>
+          <span class="program-link">View coursework →</span></a
+        ><a class="program-card" href="transcript-computer-science.html"
+          ><div class="eyebrow">02</div>
+          <h2>Bachelor’s in Computer Science</h2>
+          <p>Tiradentes University (UNIT)</p>
+          <p>2023–2025 · Graduated</p>
+          <p>9.32 / 10.00</p>
+          <span class="program-link">View coursework →</span></a
+        ><a class="program-card" href="transcript-physics.html"
+          ><div class="eyebrow">03</div>
+          <h2>Physics — Teaching Degree (<em>Licenciatura</em>)</h2>
+          <p>Federal University of Sergipe (UFS)</p>
+          <p>2019–present · In progress</p>
+          <p>8.48 / 10.00 · Approved courses only</p>
+          <span class="program-link">View coursework →</span></a
+        ><a class="program-card" href="transcript-masters.html"
+          ><div class="eyebrow">04</div>
+          <h2>Master’s in Computer Science</h2>
+          <p class="program-subtitle">
+            Computer Networks and Distributed Systems
+          </p>
+          <p class="program-focus">Research focus: Quantum Computing</p>
+          <p>Federal University of Sergipe (UFS)</p>
+          <p>2026–present · In progress</p>
+          <span class="program-link">View coursework →</span></a
+        >
+      </div>
+    </main>
+    <footer class="site-footer">
+      Copyright &copy; <span id="current-year">2026</span> Helena Carvalho
+      Leal<br /><small>All rights reserved.</small>
+    </footer>
+  </body>
+</html>
